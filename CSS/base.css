@@ -1,0 +1,15 @@
+/* base */
+* {
+    box-sizing: border-box;
+    font-family: "Pixelify Sans", sans-serif;
+}
+
+body {
+    font-family: "Pixelify Sans", sans-serif;
+    padding: var(--padding-main);
+}
+
+h1 {
+    font-size: 2rem;
+    padding-top: 10px;
+}

@@ -1,0 +1,94 @@
+/* Header */
+.background-img img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -10;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.poke-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.poke-stats {
+    border-style: none none double double;
+    border-width: 5px 5px 5px 5px;
+    border-color: black;
+    border-radius: var(--border-radius-main);
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: var(--padding-main);
+    flex-basis: 500px;
+    height: 150px;
+    background-color: var(--background-color);
+}
+
+.poke-stats:hover {
+    cursor: pointer;
+    background-color:beige;
+}
+
+.poke-stats-top {
+    display: flex;
+    align-items: center;
+    .material-symbols-outlined {
+        color: pink;
+        font-weight: bold;
+    }
+}
+
+meter{
+    width: 500px;
+}
+
+meter::after {
+    content : attr(value);
+    left:20px;
+    position:relative;
+   }
+
+.poke-container img {
+    width: 300px;
+    margin-right: 100px;
+}
+
+.poke-container img:hover {
+    position: relative;
+    right: 10px;
+    cursor: pointer;
+    
+}
+.poke-container:nth-child(3) {
+    flex-direction: row-reverse;
+    img {
+        transform: scaleX(-1);
+        margin-left: 50px;
+    }
+
+    img:hover {
+        position: relative;
+        left: 10px;
+    }
+    .poke-stats-top .material-symbols-outlined {
+        color: blue;
+        font-weight: bold;
+    }
+}
+
+.move-animation {
+    position: relative;
+    left: 10px;
+    transition: left 1s;
+}
+

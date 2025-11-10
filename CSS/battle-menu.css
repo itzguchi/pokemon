@@ -1,0 +1,46 @@
+/* Battle Menu */
+.menu {
+    border: var(--border-style-main);
+    border-radius: var(--border-radius-main);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: var(--padding-main);
+    background-color: var(--background-color);
+}
+
+.poke-moves {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.poke-moves button {
+    background: none;
+    border-style: solid solid double double;
+    border-width: 5px 5px 5px 5px;
+    border-color: black;
+    border-radius: var(--border-radius-main);
+    font-size: 1.5rem;
+    text-align: center;
+    padding: var(--padding-main);
+}
+
+.poke-moves button:hover {
+    cursor: pointer;
+    background-color:beige;
+    position: relative;
+    bottom: 5px;
+}
+
+.message-board {
+    border: var(--border-style-main);
+    border-radius: var(--border-radius-main);
+    padding: var(--padding-main);
+    font-size: 1.5rem;
+}
+
+.message-board:hover {
+    cursor: pointer;
+    background-color:beige;
+}
